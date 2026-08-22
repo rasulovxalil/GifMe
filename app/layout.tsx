@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "The Photo Bus DFW",
-  description: "Photo Booth company serving North Texas",
+  title: "Gif Me",
+  description: "Photo Booth company in Tbilisi",
 };
 
 export default function RootLayout({

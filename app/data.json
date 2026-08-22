@@ -1,0 +1,45 @@
+{
+  "services": [
+    {
+      "id": "photo-bus",
+      "title": "THE PHOTO BUS",
+      "image": "https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUybmVjM3kzYjc3YXk0d2VyNXFjb3lxazlwdG43MHpubXd2M3loZzFkaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Ma0X1M9lQB4FruMaX3/giphy.gif",
+      "description": "Our namesake, The Photo Bus™, is a high-quality mobile photo booth custom-installed in the back of our three vintage VW Buses. Fast printing, fun props, and a unique experience make The Photo Bus the perfect way to create lasting memories and bring smiles to everyone's face!",
+      "buttonText": "LEARN ABOUT THE BUS",
+      "buttonLink": "#"
+    },
+    {
+      "id": "gif-booth",
+      "title": "THE GIF BOOTH",
+      "image": "https://images.squarespace-cdn.com/content/v1/5346d09ae4b09bb5c7db8d69/1617659878447-J8PG0PDWO1EAPJQZYKPV/IMG_0024.jpg?format=1000w",
+      "description": "Your guests will love the fun and interactive experience of our GIF Booth! It's the perfect way to spark social connections at any event. Guests can easily create GIFs, Boomerangs, and single photos, capturing moments in a unique, shareable way.",
+      "buttonText": "LEARN ABOUT THE GIF BOOTH",
+      "buttonLink": "#"
+    },
+    {
+      "id": "open-booth",
+      "title": "THE OPEN BOOTH",
+      "image": "https://images.squarespace-cdn.com/content/v1/5346d09ae4b09bb5c7db8d69/1617660546178-FO8AVK0RV0HECAJR0LVL/Open-Photo-Booth-rental-dallas?format=1000w",
+      "description": "Our Open Booth offers super high-quality prints in a stylish retro exterior. With a vast selection of backgrounds to choose from and fast, on-the-spot printing, and hand made props, its our most popular non-bus option.",
+      "buttonText": "LEARN ABOUT THE OPEN BOOTH",
+      "buttonLink": "#"
+    },
+    {
+      "id": "beauty-booth",
+      "title": "THE BEAUTY BOOTH",
+      "image": "https://images.squarespace-cdn.com/content/v1/5346d09ae4b09bb5c7db8d69/1470f4f3-0c6d-4724-a7f0-b327b5b437f5/vintage+film+strip+booth.jpg?format=1000w",
+      "description": "The Beauty Booth is a hollywood style, black and white photo booth with a stunning 4x6 output. The contrast and smoothing algorithm makes everyone glow.",
+      "buttonText": "LEARN ABOUT THE BEAUTY BOOTH",
+      "buttonLink": "#"
+    },
+    {
+      "id": "trading-card-booth",
+      "title": "TRADING CARD PHOTO BOOTH",
+      "image": "https://media0.giphy.com/media/v1.Y2lkPTZjMDliOTUybjRyM2Q0bTJjNXJ5ZHh3YWJnMmhybmx6dTc5bW9kOXRuYTEwbmczdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YlVzMVvAnPQYouemI7/200w.gif",
+      "description": "Offer a memorable take away from your next event with our Trading Card Photo Booth. Double sided in a collectable style hard or soft case, every aspect can be customized.",
+      "buttonText": "LEARN ABOUT TRADING CARDS",
+      "buttonLink": "#"
+    }
+
+  ]
+}

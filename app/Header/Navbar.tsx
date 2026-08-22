@@ -6,14 +6,14 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { NavbarProps } from './Header.types';
 
-export default function Navbar({ navLinks, logoText = 'the Photo Bus', logoSubtext = 'PHOTO BOOTH CO.' }: NavbarProps) {
+export default function Navbar({ navLinks, logoText = 'Gif Me', logoSubtext = 'PHOTO BOOTH CO.' }: NavbarProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
     
 
     <AppBar
-      position="fixed"
+      position="relative"
       color="transparent"
       elevation={0}
       sx={{ top: 0, left: 0, width: '100%' }}

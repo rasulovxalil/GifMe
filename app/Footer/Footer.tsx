@@ -13,9 +13,9 @@ export default function Footer({
   logoSubtext = 'PHOTO BOOTH CO.',
   ctaText = 'SEND US A PRICING & DATE INQUIRY',
   ctaHref = '/inquiry',
-  nationwideCities = 'Kansas City | St. Louis | Austin',
+  nationwideCities = 'Tbilisi | Georgia',
   blogHref = '/blog',
-  blogText = 'The Photo Bus™ DFW Blog',
+  blogText = 'The Gif Me™ DFW Blog',
   copyrightText = '© All text, photos, and logos are copyright The GIFME™  All Rights Reserved.',
 }: FooterProps) {
   return (
@@ -89,7 +89,7 @@ export default function Footer({
       {/* 4. Social icons */}
       <Box sx={{ display: 'flex', justifyContent: 'center', gap: 1, mb: 4 }}>
         <IconButton
-          href="https://facebook.com"
+          href="https://www.facebook.com/GIFmeGlobal/"
           target="_blank"
           sx={{ bgcolor: '#fff', '&:hover': { bgcolor: '#eee' } }}
         >
@@ -103,7 +103,7 @@ export default function Footer({
           <TwitterIcon fontSize="small" />
         </IconButton>
         <IconButton
-          href="https://instagram.com"
+          href="https://www.instagram.com/smartphotospage/"
           target="_blank"
           sx={{ bgcolor: '#fff', '&:hover': { bgcolor: '#eee' } }}
         >

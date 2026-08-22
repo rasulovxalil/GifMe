@@ -5,7 +5,6 @@ import { Box } from '@mui/material';
 import Navbar from './Navbar';
 import HeroContent from './HeaderContent';
 import ScrollIndicator from './ScrollIndicator';
-import DotNavigation from './DotNavigation';
 import { navLinks } from './NavLinks';
 import { HeaderProps } from './Header.types';
 
@@ -63,8 +62,7 @@ export default function Header({
           phone={phone}
           email={email}
         />
-        <ScrollIndicator />
-        <DotNavigation totalDots={3} activeIndex={0} />
+        <ScrollIndicator distance={600} duration={1000} />
       </Box>
     </Box>
     
