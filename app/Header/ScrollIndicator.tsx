@@ -57,10 +57,10 @@ export default function ScrollIndicator({
         },
       }}
     >
-      <Typography sx={{ fontSize: '0.7rem', letterSpacing: 2, mb: 0.5 }}>
+      <Typography sx={{ fontSize: '0.9rem', letterSpacing: 2, mb: 0.5 }}>
         SCROLL
       </Typography>
-      <KeyboardArrowDownIcon />
+      <KeyboardArrowDownIcon fontSize="large" />
     </Box>
   );
 }

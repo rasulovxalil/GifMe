@@ -1,5 +1,5 @@
 export interface FooterLink {
-  label: string;
+  label: { en: string; ka: string };
   href: string;
 }
 

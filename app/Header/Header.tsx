@@ -7,17 +7,19 @@ import HeroContent from './HeaderContent';
 import ScrollIndicator from './ScrollIndicator';
 import { navLinks } from './NavLinks';
 import { HeaderProps } from './Header.types';
+import { useLanguage } from '../context/LanguageContext';
 
 export default function Header({
   logoText,
   logoSubtext,
-  heroTitle,
-  heroDescription,
+  heroText,
   phone,
   email,
   backgroundImageUrl,
 }: HeaderProps) {
   const [scrollY, setScrollY] = useState(0);
+  const { lang } = useLanguage();
+  const { heroTitle, heroDescription } = heroText[lang];
 
   useEffect(() => {
     const handleScroll = () => setScrollY(window.scrollY);
@@ -55,7 +57,7 @@ export default function Header({
     
       <Navbar navLinks={navLinks} logoText={logoText} logoSubtext={logoSubtext} />
 
-      <Box sx={{ opacity, position: 'relative', zIndex: 2, height: '100%' }}>
+      <Box sx={{ opacity, position: 'absolute', inset: 0, zIndex: 2 }}>
         <HeroContent
           title={heroTitle}
           description={heroDescription}

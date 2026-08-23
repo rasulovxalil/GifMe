@@ -1,14 +1,18 @@
 export interface NavLink {
-  label: string;
+  label: { en: string; ka: string };
   href: string;
+}
+
+export interface HeroText {
+  heroTitle: string;
+  heroDescription: string;
 }
 
 // navLinks removed from HeaderProps
 export interface HeaderProps {
   logoText?: string;
   logoSubtext?: string;
-  heroTitle: string;
-  heroDescription: string;
+  heroText: { en: HeroText; ka: HeroText };
   phone: string;
   email: string;
   backgroundImageUrl: string;
