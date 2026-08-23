@@ -46,7 +46,7 @@ export default function ScrollIndicator({
         bottom: 40,
         left: '50%',
         transform: 'translateX(-50%)',
-        display: 'flex',
+        display: { xs: 'none', md: 'flex' },
         flexDirection: 'column',
         alignItems: 'center',
         color: '#fff',

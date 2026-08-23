@@ -15,7 +15,7 @@
   "services": [
     {
       "id": "photo-bus",
-      "image": "/Photos/photo1.jpg",
+      "image": "photo1",
       "buttonLink": "#",
       "en": {
         "title": "THE PHOTO BUS",
@@ -30,7 +30,7 @@
     },
     {
       "id": "gif-booth",
-      "image": "/Photos/photo2.jpg",
+      "image": "photo2",
       "buttonLink": "#",
       "en": {
         "title": "THE GIF BOOTH",
@@ -45,7 +45,7 @@
     },
     {
       "id": "open-booth",
-      "image": "/Photos/photo3.jpg",
+      "image": "photo3",
       "buttonLink": "#",
       "en": {
         "title": "THE OPEN BOOTH",
@@ -60,7 +60,7 @@
     },
     {
       "id": "beauty-booth",
-      "image": "/Photos/photo4.jpg",
+      "image": "photo4",
       "buttonLink": "#",
       "en": {
         "title": "THE BEAUTY BOOTH",
@@ -75,7 +75,7 @@
     },
     {
       "id": "trading-card-booth",
-      "image": "/Photos/photo5.jpg",
+      "image": "photo5",
       "buttonLink": "#",
       "en": {
         "title": "TRADING CARD PHOTO BOOTH",

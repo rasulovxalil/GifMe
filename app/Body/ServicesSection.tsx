@@ -14,8 +14,20 @@ import {
 } from "@mui/material";
 import servicesData from "../data.json";
 import { useLanguage } from "../context/LanguageContext";
-import { withBasePath } from "../lib/basePath";
 import { createTheme, ThemeProvider } from '@mui/material/styles';
+import photo1 from "../Photos/photo1.jpg";
+import photo2 from "../Photos/photo2.jpg";
+import photo3 from "../Photos/photo3.jpg";
+import photo4 from "../Photos/photo4.jpg";
+import photo5 from "../Photos/photo5.jpg";
+
+const photoMap: Record<string, string> = {
+  photo1: photo1.src,
+  photo2: photo2.src,
+  photo3: photo3.src,
+  photo4: photo4.src,
+  photo5: photo5.src,
+};
 
 const ka_theme = createTheme({
   typography: {
@@ -99,7 +111,7 @@ const ServiceCard = ({ service, animate }: { service: Service; animate: boolean 
       >
         <CardMedia
           component="img"
-          image={withBasePath(service.image)}
+          image={photoMap[service.image]}
           alt={text.title}
           sx={{
             aspectRatio: "1 / 1",
