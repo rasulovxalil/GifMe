@@ -15,6 +15,13 @@ import {
 import servicesData from "../data.json";
 import { useLanguage } from "../context/LanguageContext";
 import { withBasePath } from "../lib/basePath";
+import { createTheme, ThemeProvider } from '@mui/material/styles';
+
+const ka_theme = createTheme({
+  typography: {
+    fontFamily: '"bpg_banner_caps", "Roboto", "Helvetica", "Arial", sans-serif',
+  },
+});
 
 
 
@@ -154,22 +161,24 @@ const ServicesSection: React.FC = () => {
   const isMobile = useMediaQuery(theme.breakpoints.down("sm"));
 
   return (
-    <Box component="section" sx={{ py: { xs: 6, md: 10 } }}>
-      <Container maxWidth={false}
-       sx={{
-      maxWidth: "2100px",
-      mx: "auto",
-      px: { xs: 2, md: 4 },
-    }}>
-        <Grid container spacing={{ xs: 5, md: 6 }}>
-          {services.map((service) => (
-            <Grid size={{ xs: 12, sm: 6, md: 4 }} key={service.id}>
-              <ServiceCard service={service} animate={isMobile} />
-            </Grid>
-          ))}
-        </Grid>
-      </Container>
-    </Box>
+    <ThemeProvider theme={ka_theme}>
+      <Box component="section" sx={{ py: { xs: 6, md: 10 } }}>
+        <Container maxWidth={false}
+          sx={{
+            maxWidth: "2100px",
+            mx: "auto",
+            px: { xs: 2, md: 4 },
+          }}>
+          <Grid container spacing={{ xs: 5, md: 6 }}>
+            {services.map((service) => (
+              <Grid size={{ xs: 12, sm: 6, md: 4 }} key={service.id}>
+                <ServiceCard service={service} animate={isMobile} />
+              </Grid>
+            ))}
+          </Grid>
+        </Container>
+      </Box>
+    </ThemeProvider>
   );
 };
 

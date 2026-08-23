@@ -9,7 +9,7 @@ import { NavbarProps } from './Header.types';
 import logoImg from '../icon.png';
 import { useLanguage } from '../context/LanguageContext';
 
-export default function Navbar({ navLinks, logoText = 'Gif Me', logoSubtext = 'PHOTO BOOTH CO.' }: NavbarProps) {
+export default function Navbar({ navLinks, logoText = 'Gif Me', logoSubtext = '' }: NavbarProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const { lang, setLang } = useLanguage();
 

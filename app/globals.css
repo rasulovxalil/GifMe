@@ -8,4 +8,15 @@ html,
 body {
   max-width: 100vw;
   overflow-x: hidden;
+  font-family: 'bpg_banner_caps', sans-serif;
+}
+
+
+@font-face {
+    font-family: 'bpg_banner_caps';
+    src: url('./fonts/bpg_banner_caps.eot');
+    src: url('./fonts/bpg_banner_caps.eot') format('embedded-opentype'),
+        url('./fonts/bpg_banner_caps.woff2') format('woff2'),
+        url('./fonts/bpg_banner_caps.woff') format('woff'),
+        url('./fonts/bpg_banner_caps.ttf') format('truetype');
 }
